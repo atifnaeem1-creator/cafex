@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CafeX OS · Unified Data + Intelligence Engine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Libre+Franklin:wght@300;400;500;600&family=Noto+Serif+Display:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <div class="nav-os">
+      <div class="brand">CafeX <span>OS</span></div>
+      <div class="links" id="navLinks">
+        <button class="active" data-view="dashboard">Dashboard</button>
+        <button data-view="menu">Menu</button>
+        <button data-view="operations">Operations</button>
+        <button data-view="analysis">Analysis</button>
+        <button data-view="inventory">Inventory</button>
+        <button data-view="recipes">Recipes</button>
+        <button data-view="production">Production</button>
+        <button data-view="ingredients">Ingredients</button>
+        <button data-view="settings">⚙️ Settings</button>
+        <button data-view="intelligence">🧠 Intelligence</button>
+        <button data-view="registry">📋 Core Registry</button>
+        <div class="global-search">
+          <span class="icon">🔍</span>
+          <input type="text" id="globalSearchInput" placeholder="Search..." autocomplete="off" />
+          <div class="search-dropdown" id="globalSearchDropdown"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="wrapper">
+      <!-- Views -->
+      <div class="view active" id="view-dashboard">
+        <div class="page-title">Executive Dashboard</div>
+        <div class="page-subtitle">Key metrics · daily snapshot · system health</div>
+        <div id="dashboardContent"></div>
+      </div>
+
+      <div class="view" id="view-menu">
+        <div class="page-title">Apple Tasting Menu</div>
+        <div class="page-subtitle">Fourteen Courses · Fifteen Apple Varieties On Menu</div>
+        <div id="menuContent"></div>
+      </div>
+
+      <div class="view" id="view-operations">
+        <div class="page-title">Operations · Staffing · Equipment</div>
+        <div class="page-subtitle">Hybrid Omakase + Table Service · Editable</div>
+        <div id="operationsContent"></div>
+      </div>
+
+      <div class="view" id="view-analysis">
+        <div class="page-title">Cost Analysis · P&L</div>
+        <div class="page-subtitle">Full financial breakdown</div>
+        <div id="analysisContent"></div>
+      </div>
+
+      <div class="view" id="view-inventory">
+        <div class="page-title">Inventory · Stock Management</div>
+        <div class="page-subtitle">Daily ingredient tracking · supplier data</div>
+        <div id="inventoryContent"></div>
+      </div>
+
+      <div class="view" id="view-recipes">
+        <div class="page-title">Recipe Cards</div>
+        <div class="page-subtitle">Full recipes with ingredients · methods · allergens</div>
+        <div id="recipesContent"></div>
+      </div>
+
+      <div class="view" id="view-production">
+        <div class="page-title">Production · Prep &amp; Batch</div>
+        <div class="page-subtitle">Daily prep schedules · batch yields</div>
+        <div id="productionContent"></div>
+      </div>
+
+      <div class="view" id="view-ingredients">
+        <div class="page-title">Ingredient Profiles</div>
+        <div class="page-subtitle">Landed costs · seasonality · provenance</div>
+        <div id="ingredientsContent"></div>
+      </div>
+
+      <div class="view" id="view-settings">
+        <div class="page-title">⚙️ System Settings</div>
+        <div class="page-subtitle">Adjust portions, pricing, and retail quantities — all updates are live</div>
+        <div id="settingsContent"></div>
+      </div>
+
+      <div class="view" id="view-intelligence">
+        <div class="page-title">🧠 Operational Intelligence</div>
+        <div class="page-subtitle">Backend Decision Intelligence Layer · Ingredient‑agnostic · AI‑ready</div>
+        <div id="intelligenceContent"></div>
+      </div>
+
+      <div class="view" id="view-registry">
+        <div class="page-title">📋 Core Registry</div>
+        <div class="page-subtitle">Single Source of Truth · Master Data &amp; Transaction State · Click relationships to navigate</div>
+        <div id="registryContent"></div>
+      </div>
+
+      <div class="note" id="systemNote">🔄 All data is live. Changes propagate instantly across all views.</div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/compute.js"></script>
+    <script src="js/registry.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/views/dashboard.js"></script>
+    <script src="js/views/menu.js"></script>
+    <script src="js/views/operations.js"></script>
+    <script src="js/views/analysis.js"></script>
+    <script src="js/views/inventory.js"></script>
+    <script src="js/views/recipes.js"></script>
+    <script src="js/views/production.js"></script>
+    <script src="js/views/ingredients.js"></script>
+    <script src="js/views/settings.js"></script>
+    <script src="js/views/intelligence.js"></script>
+    <script src="js/views/registry.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+/* ── Reset & Base ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cream: #faf7f2;
+  --warm: #f3ede4;
+  --ink: #1b2a4a;
+  --gold: #c9a84c;
+  --gold-light: #d4b96a;
+  --slate: #5a6778;
+  --muted: #8e9aab;
+  --sage: #7a8b6f;
+  --copper: #9b4d3a;
+  --deep: #0f1a2e;
+}
+
+body {
+  background: var(--deep);
+  color: var(--ink);
+  font-family: "Libre Franklin", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Fonts */
+.cormorant {
+  font-family: "Cormorant Garamond", serif;
+}
+
+.noto-serif {
+  font-family: "Noto Serif Display", serif;
+}
+
+/* Utility Classes */
+.flex-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 4px;
+}
+
+.status-green {
+  background: #4caf50;
+}
+
+.status-yellow {
+  background: #ffc107;
+}
+
+.status-red {
+  background: #f44336;
+}

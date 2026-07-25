@@ -1,0 +1,62 @@
+@media (max-width: 860px) {
+  .nav-os {
+    padding: 10px 16px;
+  }
+  .global-search input {
+    width: 120px;
+  }
+  .global-search input:focus {
+    width: 160px;
+  }
+  .search-dropdown {
+    right: auto;
+    left: 0;
+    min-width: 240px;
+  }
+  .wrapper {
+    padding: 20px 16px;
+  }
+  .registry-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .registry-detail-panel {
+    position: static;
+    max-height: none;
+  }
+  .registry-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .registry-controls .filter-group {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 700px) {
+  .nav-os .links {
+    gap: 4px;
+  }
+  .global-search input {
+    width: 100px;
+    font-size: 10px;
+    padding: 5px 10px 5px 28px;
+  }
+  .global-search input:focus {
+    width: 140px;
+  }
+}
+
+@media (max-width: 440px) {
+  .registry-table {
+    font-size: 10px;
+    min-width: 340px;
+  }
+  .registry-table th,
+  .registry-table td {
+    padding: 4px 6px;
+  }
+  .registry-detail-panel .profile-header h3 {
+    font-size: 18px;
+  }
+}
